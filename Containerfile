@@ -9,7 +9,7 @@ COPY system_files /system_files
 FROM ghcr.io/ublue-os/akmods:coreos-stable-"${FEDORA_VERSION}" AS akmods
 FROM ghcr.io/ublue-os/akmods-zfs:coreos-stable-"${FEDORA_VERSION}" AS akmods-zfs
 
-FROM ghcr.io/zirconium-dev/zirconium@latest AS base
+FROM ghcr.io/zirconium-dev/zirconium:latest AS base
 
 ## Other possible base images include:
 # FROM ghcr.io/ublue-os/bazzite:latest
